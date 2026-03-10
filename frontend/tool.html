@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Code Story Generator | Tool</title>
+
+  <!-- Mobile Responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tool CSS -->
+  <link rel="stylesheet" href="css/tool.css" />
+</head>
+
+<body>
+
+  <!-- =============== TOOL PAGE WRAPPER =============== -->
+  <div class="tool-page">
+
+    <!-- =============== HEADER =============== -->
+    <header class="tool-header animate fade-down">
+      <h1>AI Code Story Generator</h1>
+      <p>
+        Paste your code and understand it using real-world stories,
+        visuals, and clear explanations.
+      </p>
+      <div class="session-bar">
+        <span id="userInfo">Not logged in</span>
+        <button id="logoutBtn" type="button">Logout</button>
+      </div>
+    </header>
+
+    <!-- =============== CONTROL PANEL =============== -->
+    <section class="control-panel animate fade-up">
+
+      <div class="control-box">
+        <label>Explanation Language</label>
+        <select id="language">
+          <option value="english">English</option>
+          <option value="tamil">Tamil</option>
+        </select>
+      </div>
+
+      <div class="control-box">
+        <label>Story Mode</label>
+        <select id="mode">
+          <option value="normal">Normal Mode</option>
+          <option value="kids">Kids Mode</option>
+          <option value="professional">Professional Mode</option>
+        </select>
+      </div>
+
+      <!-- TEMPLATE SELECT (IMPORTANT) -->
+      <div class="control-box">
+        <label>Example Templates</label>
+        <select id="templateSelect">
+          <option value="">Select Example</option>
+        </select>
+      </div>
+
+    </section>
+
+    <!-- =============== MAIN WORK AREA =============== -->
+    <section class="workspace">
+
+      <!-- CODE INPUT -->
+      <div class="editor-section animate slide-left">
+        <h2>Paste Your Code</h2>
+        <textarea id="codeInput" placeholder="Paste your programming code here..."></textarea>
+
+        <button id="analyzeBtn">Analyze Code</button>
+      </div>
+
+      <!-- OUTPUT SECTION -->
+      <div class="output-section animate slide-right">
+
+        <!-- DIFFICULTY -->
+        <div class="output-card difficulty-card">
+          <h3>Difficulty Level</h3>
+          <p id="difficultyResult">Not analyzed yet</p>
+        </div>
+
+        <!-- VISUAL SUMMARY -->
+        <div class="output-card visual-card">
+          <h3>Visual Concept Summary</h3>
+          <div class="visual-icons">
+            <span id="varIcon">📦 Variables</span>
+            <span id="condIcon">🤔 Conditions</span>
+            <span id="loopIcon">🔁 Loops</span>
+            <span id="outIcon">🖥 Output</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =============== STORY OUTPUT =============== -->
+    <section class="story-section animate fade-up">
+      <h2>Real-World Story</h2>
+      <pre id="storyOutput" class="output-box">
+Your real-world story will appear here after analysis.
+      </pre>
+    </section>
+
+    <!-- =============== LINE BY LINE OUTPUT =============== -->
+    <section class="linebyline-section animate fade-up">
+      <h2>Line-by-Line Explanation</h2>
+      <pre id="lineOutput" class="output-box">
+Line-by-line explanation will be shown here.
+      </pre>
+    </section>
+
+    <section class="history-section animate fade-up">
+      <h2>History</h2>
+      <div class="history-grid">
+        <div class="history-card">
+          <h3>Login History</h3>
+          <ul id="loginHistoryList" class="history-list"></ul>
+        </div>
+        <div class="history-card">
+          <h3>Analysis History</h3>
+          <ul id="analysisHistoryList" class="history-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTION BUTTONS -->
+<section class="action-section animate fade-in">
+  <button id="voiceBtn">🔊 Play Voice</button>
+
+  <!-- PDF SAVE BUTTON -->
+ <button id="pdfBtn">📄 Download PDF</button>
+
+
+  <button id="clearBtn">♻ Clear</button>
+</section>
+
+
+    <!-- =============== LEARNING NOTE =============== -->
+    <section class="note-section animate fade-up">
+      <h3>Learning Tip</h3>
+      <p>
+        Focus on understanding the logic behind the code instead of
+        memorizing syntax. This tool helps you think like a programmer.
+      </p>
+    </section>
+
+    <!-- =============== FOOTER =============== -->
+    <footer class="tool-footer animate fade-in">
+      <p>Educational Project • AI Code Story Generator</p>
+    </footer>
+
+  </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/tool.js"></script>
+
+</body>
+</html>

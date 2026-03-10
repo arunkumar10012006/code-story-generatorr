@@ -1,0 +1,408 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #e5e7eb;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ===============================
+   TOOL PAGE WRAPPER
+================================ */
+.tool-page {
+  width: 100%;
+  padding: 40px 6%;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.tool-header {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.tool-header h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tool-header p {
+  margin-top: 12px;
+  color: #cbd5f5;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.session-bar {
+  margin-top: 16px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.session-bar span {
+  font-size: 0.95rem;
+  color: #cbd5f5;
+}
+
+.session-bar button {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: #e5e7eb;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+/* ===============================
+   CONTROL PANEL
+================================ */
+.control-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(14px);
+  margin-bottom: 55px;
+}
+
+.control-box label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.control-box select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #020617;
+  color: #e5e7eb;
+  border: 1px solid rgba(255,255,255,0.15);
+  outline: none;
+}
+
+/* ===============================
+   WORKSPACE
+================================ */
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  margin-bottom: 65px;
+}
+
+@media (max-width: 900px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===============================
+   EDITOR SECTION
+================================ */
+.editor-section {
+  background: rgba(255,255,255,0.04);
+  padding: 32px;
+  border-radius: 26px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.editor-section h2 {
+  margin-bottom: 15px;
+  color: #38bdf8;
+}
+
+.editor-section textarea {
+  width: 100%;
+  height: 260px;
+  background: #020617;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.15);
+  padding: 16px;
+  color: #e5e7eb;
+  resize: none;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.editor-section textarea:focus {
+  border-color: #38bdf8;
+}
+
+.editor-section button {
+  margin-top: 22px;
+  width: 100%;
+  padding: 14px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #020617;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.editor-section button:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 18px 45px rgba(56,189,248,0.45);
+}
+
+/* ===============================
+   OUTPUT SECTION
+================================ */
+.output-section {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.output-card {
+  background: linear-gradient(
+    160deg,
+    rgba(56,189,248,0.1),
+    rgba(168,85,247,0.1)
+  );
+  padding: 26px;
+  border-radius: 24px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.output-card h3 {
+  margin-bottom: 10px;
+  color: #a855f7;
+}
+
+.difficulty-card p {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+/* ===============================
+   VISUAL ICONS (IMPORTANT FOR JS)
+================================ */
+.visual-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.visual-icons span {
+  background: rgba(255,255,255,0.08);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  border: 1px solid rgba(255,255,255,0.15);
+  opacity: 0.4;
+  transition: all 0.3s ease;
+}
+
+/* ACTIVE STATE (JS toggles this) */
+.visual-icons span.active {
+  opacity: 1;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  color: #020617;
+  box-shadow: 0 0 20px rgba(168,85,247,0.5);
+}
+
+/* ===============================
+   STORY & LINE OUTPUT
+================================ */
+.story-section,
+.linebyline-section {
+  margin-bottom: 55px;
+}
+
+.story-section h2,
+.linebyline-section h2 {
+  margin-bottom: 15px;
+  color: #38bdf8;
+}
+
+.output-box {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 26px;
+  border-radius: 22px;
+  min-height: 120px;
+  color: #cbd5f5;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+.action-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  justify-content: center;
+  margin-bottom: 45px;
+}
+
+.action-section button {
+  padding: 12px 28px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  color: #020617;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.action-section button:hover {
+  transform: scale(1.12);
+  box-shadow: 0 12px 35px rgba(168,85,247,0.45);
+}
+
+/* ===============================
+   LEARNING NOTE
+================================ */
+.note-section {
+  background: rgba(255,255,255,0.06);
+  padding: 32px;
+  border-radius: 24px;
+  border: 1px solid rgba(255,255,255,0.1);
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.note-section h3 {
+  margin-bottom: 10px;
+  color: #a855f7;
+}
+
+.note-section p {
+  color: #cbd5f5;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.tool-footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+/* ===============================
+   HISTORY
+================================ */
+.history-section {
+  margin-bottom: 55px;
+}
+
+.history-section h2 {
+  margin-bottom: 16px;
+  color: #38bdf8;
+}
+
+.history-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.history-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.history-card h3 {
+  margin-bottom: 10px;
+  color: #a855f7;
+}
+
+.history-list {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  max-height: 260px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.history-list li {
+  font-size: 0.9rem;
+  color: #cbd5f5;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: rgba(2, 6, 23, 0.45);
+}
+
+/* ===============================
+   ANIMATIONS
+================================ */
+.animate {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.9s ease forwards;
+}
+
+.fade-up { animation-delay: 0.2s; }
+.fade-in { animation-delay: 0.4s; }
+.slide-left { animation-delay: 0.3s; }
+.slide-right { animation-delay: 0.3s; }
+.fade-down { animation-delay: 0.2s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* ===============================
+   PDF BUTTON SPECIAL STYLE
+================================ */
+.pdf-btn {
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  color: #020617;
+  font-weight: 600;
+}
+
+.pdf-btn:hover {
+  transform: scale(1.12);
+  box-shadow: 0 12px 35px rgba(34, 197, 94, 0.45);
+}
+
+
+/* ===============================
+   MOBILE OPTIMIZATION
+================================ */
+@media (max-width: 600px) {
+  .tool-page {
+    padding: 30px 5%;
+  }
+
+  .editor-section textarea {
+    height: 200px;
+  }
+}

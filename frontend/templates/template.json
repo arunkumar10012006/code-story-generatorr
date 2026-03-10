@@ -1,0 +1,44 @@
+{
+  "templates": [
+    {
+      "id": 1,
+      "title": "Variable and Output (Easy)",
+      "language": "C",
+      "difficulty": "Easy",
+      "description": "Demonstrates variable assignment and output statement.",
+      "code": "int age = 20;\nprintf(\"Age is %d\", age);"
+    },
+    {
+      "id": 2,
+      "title": "Simple Condition (Medium)",
+      "language": "C",
+      "difficulty": "Medium",
+      "description": "Checks a condition using if statement.",
+      "code": "int marks = 75;\nif(marks >= 50) {\n  printf(\"Pass\");\n}"
+    },
+    {
+      "id": 3,
+      "title": "Loop Example (Medium)",
+      "language": "Java",
+      "difficulty": "Medium",
+      "description": "Prints numbers using a loop.",
+      "code": "for(int i = 1; i <= 5; i++) {\n  System.out.println(i);\n}"
+    },
+    {
+      "id": 4,
+      "title": "Condition with Loop (Hard)",
+      "language": "Python",
+      "difficulty": "Hard",
+      "description": "Uses loop and condition together.",
+      "code": "for i in range(1,6):\n  if i % 2 == 0:\n    print(i)"
+    },
+    {
+      "id": 5,
+      "title": "JavaScript Output Example",
+      "language": "JavaScript",
+      "difficulty": "Easy",
+      "description": "Displays message using console output.",
+      "code": "let name = \"Luna\";\nconsole.log(name);"
+    }
+  ]
+}

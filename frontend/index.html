@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Code Story Generator</title>
+
+  <!-- Mobile Responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO / Academic -->
+  <meta name="description" content="AI-powered web application to understand programming logic using real-world stories and visual explanations.">
+  <meta name="keywords" content="AI Code Explanation, Code Story Generator, Programming Learning Tool">
+  <meta name="author" content="Final Year Project">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ================= MAIN WRAPPER ================= -->
+  <div class="page">
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section animate fade-up">
+      <div class="hero-content">
+        <h1>
+          Learn Programming<br />
+          Through Stories, Not Syntax
+        </h1>
+        <p>
+          AI Code Story Generator helps beginners understand programming
+          logic using real-world examples, line-by-line explanations,
+          and visual learning techniques.
+        </p>
+
+        <div class="hero-actions">
+          <button onclick="window.location.href='login.html'">Login</button>
+          <button onclick="window.location.href='tool.html'">Try Live Demo</button>
+          <button class="secondary" aria-label="Explore Features">
+            Explore Features
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="video-bg">
+  <video autoplay muted loop playsinline>
+    <source src="video/videoo.mp4" type="video/mp4" />
+  </video>
+</div>
+
+    <!-- ================= HIGHLIGHTS ================= -->
+    <section class="highlights-section animate fade-in">
+      <div class="highlight-card">
+        <h3>Beginner Friendly</h3>
+        <p>Designed especially for students new to coding.</p>
+      </div>
+      <div class="highlight-card">
+        <h3>AI Powered</h3>
+        <p>Smart logic analysis without confusing terminology.</p>
+      </div>
+      <div class="highlight-card">
+        <h3>Multi-Language</h3>
+        <p>Supports English and simple Tamil explanations.</p>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about-section animate slide-left">
+      <h2>Why This Project Exists</h2>
+      <p>
+        Many beginners struggle with programming because they are taught
+        syntax before logic. This project changes that approach by
+        converting code into meaningful real-world stories that anyone
+        can understand.
+      </p>
+      <p>
+        Instead of memorizing keywords, learners understand how code
+        behaves in everyday life situations.
+      </p>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="features-section">
+      <h2 class="section-title animate fade-up">
+        Core Learning Features
+      </h2>
+
+      <div class="features-grid">
+
+        <div class="feature-box animate zoom-in">
+          <h3>Code → Real-World Story</h3>
+          <p>
+            Programming logic is transformed into simple daily-life
+            stories using relatable examples.
+          </p>
+        </div>
+
+        <div class="feature-box animate zoom-in">
+          <h3>Line-by-Line Explanation</h3>
+          <p>
+            Every line of code is explained clearly to improve
+            understanding.
+          </p>
+        </div>
+
+        <div class="feature-box animate zoom-in">
+          <h3>Difficulty Analyzer</h3>
+          <p>
+            Automatically identifies whether the code is Easy, Medium,
+            or Hard.
+          </p>
+        </div>
+
+        <div class="feature-box animate zoom-in">
+          <h3>Visual Learning Icons</h3>
+          <p>
+            Variables, conditions, loops, and outputs are shown using
+            visual icons.
+          </p>
+        </div>
+
+        <div class="feature-box animate zoom-in">
+          <h3>English & Tamil Support</h3>
+          <p>
+            Users can choose their preferred language for explanations.
+          </p>
+        </div>
+
+        <div class="feature-box animate zoom-in">
+          <h3>Voice & Download</h3>
+          <p>
+            Listen to explanations and download them for offline learning.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="workflow-section animate slide-right">
+      <h2>How It Works</h2>
+
+      <div class="workflow-steps">
+        <div class="step-card">
+          <span>01</span>
+          <p>User pastes programming code</p>
+        </div>
+        <div class="step-card">
+          <span>02</span>
+          <p>System analyses logic and structure</p>
+        </div>
+        <div class="step-card">
+          <span>03</span>
+          <p>Story and explanations are generated</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TARGET USERS ================= -->
+    <section class="users-section animate fade-up">
+      <h2>Who Is This For?</h2>
+      <ul>
+        <li>College students learning programming</li>
+        <li>Beginners struggling with logic building</li>
+        <li>Self-learners and career switchers</li>
+        <li>Teachers explaining programming concepts</li>
+      </ul>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta-section animate pulse">
+      <h2>Ready to Understand Code the Easy Way?</h2>
+      <p>Stop memorizing syntax. Start understanding logic.</p>
+      <button onclick="window.location.href='tool.html'">
+        Launch AI Code Story Generator
+      </button>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer animate fade-in">
+      <p>
+        © <span id="year"></span> AI Code Story Generator • Educational Project
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- ================= JS ================= -->
+  <script src="js/script.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
